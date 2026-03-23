@@ -1,0 +1,16 @@
+# API credentials and secrets
+pdf-text-reader-mcp/docs/doc.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+
+# Java
+*.class
+*.jar
+
+# macOS
+.DS_Store
